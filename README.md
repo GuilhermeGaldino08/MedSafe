@@ -16,7 +16,6 @@ Projeto desenvolvido na **Escola Senai Paulo Antônio Skaf** (São Paulo – 202
 - [Estrutura do Projeto](#estrutura-do-projeto)
 - [Como Configurar e Rodar](#como-configurar-e-rodar)
 - [Tópicos MQTT e Payloads](#tópicos-mqtt-e-payloads)
-- [Evidências (Prints e Vídeo)](#evidências-prints-e-vídeo)
 - [Integrantes](#integrantes)
 
 ---
