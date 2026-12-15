@@ -109,7 +109,7 @@ O botão cima alterna entre **6 telas** informativas:
 ```text
 MedSafe/
 ├── platformio.ini          <- board_build.filesystem = littlefs
-├── REQUISITOS.md           <- levantamento de requisitos e matriz de rastreabilidade
+├── REQUISITOS.md           <- levantamento de requisitos 
 ├── .gitignore              <- bloqueia confidencial.h e data/certs/
 ├── data/
 │   └── certs/
