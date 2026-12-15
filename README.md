@@ -225,4 +225,4 @@ Confirmação publicada automaticamente em `<BASE_TOPICO>/resposta`:
 - **Caio Henrique Oliveira**
 - **Giselly Gomes**
 - **Guilherme Galdino**
-- **Pietro**
+- **Pietro Lourenço**
