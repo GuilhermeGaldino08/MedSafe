@@ -209,16 +209,6 @@ Confirmação publicada automaticamente em `<BASE_TOPICO>/resposta`:
 
 ---
 
-## Evidências (Prints e Vídeo)
-
-- **Prototipagem / Caixa 3D e Circuito:** *(adicionar foto da montagem física)*
-- **Display LCD 20x4 em funcionamento:** *(adicionar foto das telas)*
-- **AWS IoT Core (MQTT Test Client):** *(adicionar print recebendo a telemetria)*
-- **Amazon DynamoDB:** *(adicionar print da tabela com os registros gravados)*
-- **Vídeo de Demonstração (até 3 min):** *(inserir link do vídeo)*
-
----
-
 ## Integrantes
 
 - **Arthur Quintella**
