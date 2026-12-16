@@ -85,6 +85,9 @@ APIs (Open-Meteo / Time) ──┘       │
 | **Buzzer** | Alarme sonoro (2700 Hz) | `18` |
 | **Display LCD 20x4 (I2C)** | Interface de visualização | `0x27` |
 | **Botão BOOT** | Segurar 3s para abrir o Portal Cativo | `0` |
+<img width="830" height="548" alt="Diagrama esquemático ilustrativo do circuito MedSafe" src="https://github.com/user-attachments/assets/75f60fff-19c9-4258-9cb2-742f10ef6316" />
+
+> **Atenção:** Os pinos do esquema acima são apenas ilustrativos e não correspondem necessariamente às GPIOs reais definidas no firmware.
 
 ---
 
