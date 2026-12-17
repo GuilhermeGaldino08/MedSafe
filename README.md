@@ -1,6 +1,6 @@
 # MedSafe — Caixa Inteligente de Medicamentos (IoT)
 
-Sistema IoT desenvolvido com **ESP32-S3**, sensores ambientais, **APIs externas** e **AWS IoT Core + Amazon DynamoDB** para monitorar o armazenamento de medicamentos em temperatura ambiente, emitir alertas locais e registrar telemetria em nuvem.
+Sistema IoT desenvolvido com **ESP32-S3**, **sensores ambientais**, **APIs externas** e **AWS IoT Core + Amazon DynamoDB** para monitorar o armazenamento de medicamentos em temperatura ambiente, emitir alertas locais e registrar telemetria em nuvem.
 
 Projeto desenvolvido na **Escola Senai Paulo Antônio Skaf** (São Paulo – 2026).
 
