@@ -1,6 +1,6 @@
 # MedSafe — Caixa Inteligente de Medicamentos (IoT)
 
-Sistema IoT desenvolvido com **ESP32**, sensores ambientais, **APIs externas** e **AWS IoT Core + Amazon DynamoDB** para monitorar o armazenamento de medicamentos em temperatura ambiente, emitir alertas locais e registrar telemetria em nuvem.
+Sistema IoT desenvolvido com **ESP32-S3**, sensores ambientais, **APIs externas** e **AWS IoT Core + Amazon DynamoDB** para monitorar o armazenamento de medicamentos em temperatura ambiente, emitir alertas locais e registrar telemetria em nuvem.
 
 Projeto desenvolvido na **Escola Senai Paulo Antônio Skaf** (São Paulo – 2026).
 
@@ -11,7 +11,7 @@ Projeto desenvolvido na **Escola Senai Paulo Antônio Skaf** (São Paulo – 202
 - [Sobre o Projeto](#sobre-o-projeto)
 - [Arquitetura do Sistema](#arquitetura-do-sistema)
 - [Funcionalidades e Regras de Alerta](#funcionalidades-e-regras-de-alerta)
-- [Hardware e Pinagem (ESP32)](#hardware-e-pinagem-esp32)
+- [Hardware e Pinagem (ESP32-S3)](#hardware-e-pinagem-esp32-s3)
 - [Telas do Display LCD 20x4](#telas-do-display-lcd-20x4)
 - [Estrutura do Projeto](#estrutura-do-projeto)
 - [Como Configurar e Rodar](#como-configurar-e-rodar)
@@ -35,7 +35,7 @@ Muitos pacientes armazenam medicamentos de uso contínuo em locais sujeitos ao c
 
 ```text
 Sensores (DHT22 + Tampa) ──┐
-Botões (Cima / Baixo)    ──┼──> [ESP32] ──> [LCD 20x4 + LEDs + Buzzer]
+Botões (Cima / Baixo)    ──┼──> [ESP32-S3] ──> [LCD 20x4 + LEDs + Buzzer]
 APIs (Open-Meteo / Time) ──┘       │
                                    │ MQTT (Porta 8883)
                                    ▼
@@ -72,7 +72,7 @@ APIs (Open-Meteo / Time) ──┘       │
 
 ---
 
-## Hardware e Pinagem (ESP32)
+## Hardware e Pinagem (ESP32-S3)
 
 | Componente | Função | GPIO |
 | :--- | :--- | :---: |
@@ -120,6 +120,7 @@ MedSafe/
 │       └── private.key     <- NUNCA versionado no GitHub
 ├── include/
 │   ├── confidencial.h      <- credenciais e endpoint AWS (NUNCA versionado)
+│   ├── confidencial.h.exemplo
 │   ├── alarme.h
 │   ├── alertas.h
 │   ├── api_clima.h
@@ -158,7 +159,7 @@ MedSafe/
 
 > **Atenção:** Nunca suba `include/confidencial.h` nem os arquivos `.key`, `.crt` ou `.pem` de `data/certs/` para o GitHub.
 
-### 3. Upload para o ESP32
+### 3. Upload para o ESP32-S3
 1. Envie os certificados para a memória flash (LittleFS).
 2. Compile e grave o firmware na placa.
 3. Acompanhe o diagnóstico pelo **Serial Monitor**.
