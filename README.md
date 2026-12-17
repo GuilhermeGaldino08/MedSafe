@@ -153,7 +153,7 @@ MedSafe/
    - `AmazonRootCA1.pem`
    - `dispositivo.crt`
    - `private.key`
-2. Preencha o arquivo `include/confidencial.h` com seu endpoint do AWS IoT Core (`BROKER`), `CLIENT_ID`, `BASE_TOPICO` e configurações do Portal Cativo.
+2. Copie o arquivo `include/confidencial.h.examplo` para `include/confidencial.h` e preencha com seu endpoint real do AWS IoT Core (`BROKER`), `CLIENT_ID`, `BASE_TOPICO` e configurações do Portal Cativo.
 3. Confirme que `include/confidencial.h` e `data/certs/` estão no `.gitignore` antes de qualquer commit.
 
 > **Atenção:** Nunca suba `include/confidencial.h` nem os arquivos `.key`, `.crt` ou `.pem` de `data/certs/` para o GitHub.

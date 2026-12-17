@@ -1,0 +1,21 @@
+#ifndef CONFIDENCIAL_H
+#define CONFIDENCIAL_H
+
+// ===== PORTAL CATIVO (MODO AP) =====
+#define NOME_PORTAL "Portal_MedSafe"
+#define SENHA_PORTAL nullptr // Por padrão sem senha
+
+// ===== AWS IOT CORE =====
+#define BROKER "Endereço do BROKER"
+#define PORTA_BROKER 8883
+#define CLIENT_ID "esp32-MedSafe"
+
+// ===== CAMINHOS DOS CERTIFICADOS (data/certs) =====
+#define CERT_CA "/certs/AmazonRootCA1.pem"
+#define CERT_DISPOSITIVO "/certs/dispositivo.crt"
+#define CERT_CHAVE "/certs/private.key"
+
+// ===== TÓPICO BASE MQTT =====
+#define BASE_TOPICO "MedSafe"
+
+#endif
